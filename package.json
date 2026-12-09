@@ -86,7 +86,7 @@
 		"@storybook/addon-a11y": "^10.2.10",
 		"@storybook/addon-docs": "^10.2.10",
 		"@storybook/addon-webpack5-compiler-swc": "^4.0.3",
-		"@storybook/react-webpack5": "^10.2.10",
+		"@storybook/react-webpack5": "^11.0.3",
 		"@testing-library/dom": "^9.3.4",
 		"@testing-library/jest-dom": "^5.16.5",
 		"@testing-library/react": "^12.1.5",
